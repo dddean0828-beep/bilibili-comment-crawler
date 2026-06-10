@@ -1,0 +1,24 @@
+# 数据文件
+*.csv
+*.db
+
+# 截图和调试文件
+*.png
+*.svg
+
+# cookies（敏感信息，绝对不能上传）
+cookies.json
+bili_cookies.json
+*cookies*
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm 配置
+.idea/
+
+# 虚拟环境
+venv/
+.venv/
